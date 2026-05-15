@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(timeout 5 curl -s http://localhost:3000)",
+      "Bash(npm run *)"
+    ]
+  }
+}
